@@ -48,7 +48,7 @@
     "@types/google-apps-script": "^2.0.15",
     "@types/jest": "^30.0.0",
     "hast-util-from-parse5": "^8.0.4",
-    "hast-util-select": "^6.0.4",
+    "hast-util-select": "^6.0.5",
     "jest": "^30.5.2",
     "rimraf": "^6.1.4",
     "rollup": "^4.68.8",
