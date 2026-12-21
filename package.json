@@ -43,7 +43,7 @@
     "@notionhq/client": "^4.0.2",
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "@rollup/plugin-typescript": "^12.3.1",
     "@types/google-apps-script": "^2.0.15",
     "@types/jest": "^30.0.0",
