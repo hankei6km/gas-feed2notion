@@ -122,5 +122,5 @@ dist
 /md2html.zip
 /tmp/
 /build/
-/test/build/feed2notion.spec.js
+/test/build/
 /index.d.ts

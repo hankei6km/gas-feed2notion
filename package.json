@@ -26,8 +26,8 @@
     "setup:clasp": "bash scripts/setup-clasp.sh && bash scripts/setup-clasprc.sh",
     "cleanup:clasp": "bash scripts/cleanup-clasp.sh",
     "clean": "npm run clean:build && npm run clean:test",
-    "clean:build": "rimraf index.d.ts build/*",
-    "clean:test": "rimraf test/build/*.spec.js",
+    "clean:build": "rm -rf index.d.ts build/*",
+    "clean:test": "rm -rf test/build",
     "build": "npm run clean:build && bash scripts/build.sh",
     "push": "bash scripts/clasp-with-auth.sh push",
     "deploy": "bash scripts/clasp-with-auth.sh deploy",
@@ -40,22 +40,17 @@
     "parse5": "^8.0.0"
   },
   "devDependencies": {
+    "@hankei6km/files-to-licenses": "^0.1.1",
     "@notionhq/client": "^4.0.2",
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-node-resolve": "^16.1.0",
-    "@rollup/plugin-typescript": "^12.3.1",
     "@types/google-apps-script": "^2.0.15",
     "@types/jest": "^30.0.0",
+    "esbuild": "^0.28.2",
     "hast-util-from-parse5": "^8.0.4",
     "hast-util-select": "^7.0.0",
     "jest": "^30.5.2",
-    "rimraf": "^6.1.4",
-    "rollup": "^4.68.8",
-    "rollup-plugin-license": "^3.7.1",
     "ts-jest": "^29.4.14",
     "ts-node": "^10.9.2",
-    "tslib": "^2.8.1",
+    "tslib": "^2.9.1",
     "typescript": "^6.0.3"
   }
 }
