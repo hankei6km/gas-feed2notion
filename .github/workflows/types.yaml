@@ -47,17 +47,17 @@ jobs:
           echo 'tag_name: ${{ github.event.release.tag_name }}'
           exit 1
 
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
       # npm に公開するように .npmrc ファイルを設定する
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '14.x'
           registry-url: 'https://registry.npmjs.org'
 
       # https://docs.github.com/ja/free-pro-team@latest/actions/guides/caching-dependencies-to-speed-up-workflows
       - name: Cache node modules
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         env:
           cache-name: cache-node-modules
         with:
