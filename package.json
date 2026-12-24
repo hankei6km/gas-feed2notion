@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@hankei6km/files-to-licenses": "^0.1.1",
-    "@notionhq/client": "^4.0.2",
+    "@notionhq/client": "^5.35.2",
     "@types/google-apps-script": "^2.0.15",
     "@types/jest": "^30.0.0",
     "esbuild": "^0.28.2",
